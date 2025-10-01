@@ -57,7 +57,6 @@
     { user: principal, ip-id: uint }
     { license-id: uint, expiration-time: uint }
 )
-
 ;; IP Revenue Tracking
 (define-map ip-revenue
     { ip-id: uint }

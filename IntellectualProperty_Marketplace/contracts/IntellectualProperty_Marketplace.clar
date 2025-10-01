@@ -273,7 +273,6 @@
         (ok true)
     )
 )
-
 ;; Update IP asset status
 (define-public (toggle-ip-status (ip-id uint))
     (let

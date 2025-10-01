@@ -288,7 +288,6 @@
         (ok true)
     )
 )
-
 ;; Update IP pricing
 (define-public (update-ip-price (ip-id uint) (new-price uint))
     (let

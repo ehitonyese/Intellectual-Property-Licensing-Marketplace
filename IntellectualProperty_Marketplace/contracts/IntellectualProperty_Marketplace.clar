@@ -37,7 +37,6 @@
         created-at: uint
     }
 )
-
 ;; License Registry
 (define-map licenses
     { license-id: uint }

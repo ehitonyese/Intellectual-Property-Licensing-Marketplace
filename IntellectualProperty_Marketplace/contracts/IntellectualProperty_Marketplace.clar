@@ -320,7 +320,6 @@
         (ok true)
     )
 )
-
 ;; Update platform fee (contract owner only)
 (define-public (update-platform-fee (new-fee uint))
     (begin

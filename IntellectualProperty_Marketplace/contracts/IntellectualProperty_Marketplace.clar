@@ -237,7 +237,6 @@
         (ok new-license-id)
     )
 )
-
 ;; Pay royalties on a license
 (define-public (pay-royalty (license-id uint) (amount uint))
     (let

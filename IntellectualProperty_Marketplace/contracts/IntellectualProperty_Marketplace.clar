@@ -173,7 +173,6 @@
         (ok new-ip-id)
     )
 )
-
 ;; Purchase license
 (define-public (purchase-license (ip-id uint) (current-time uint))
     (let
